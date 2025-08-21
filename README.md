@@ -1,1 +1,2 @@
 # Market-Research_Project
+Researched the healthcare equipment market to study growth trends, market size, and competitive landscape for better business insights. Analyzed industry data to highlight opportunities, risks, and patterns that supported informed decision making for clients. Prepared reports that explained market dynamics, company performance, and future outlook in a clear and structured way.
